@@ -1,2 +1,4 @@
 Hello World!
 I am learning GitHub for IT101.
+Name: Barkha Kumari
+Major: Information Technology
